@@ -83,6 +83,19 @@ export function applyFixes(input: string, errors: LintError[]): string;
  */
 export function getVersion(): string;
 /**
+ * Result object for removeFrontMatter.
+ */
+export type RemoveFrontMatterResult = {
+    /**
+     * Markdown content.
+     */
+    content: string;
+    /**
+     * Front matter lines.
+     */
+    frontMatterLines: string[];
+};
+/**
  * Result object for getEffectiveConfig.
  */
 export type GetEffectiveConfigResult = {
